@@ -1,0 +1,36 @@
+ :root{
+--main-color: #267797;
+--secondary-color: #6d78b6;
+--highlight-color: #2F578A;
+--bg-color: #36ADA3;
+--text-color: #ffffff00;
+ 
+--main-font: 'Helvetica Neue', sans-serif;
+--heading-font: 'Georgia', serif;
+ 
+--radius: 8px;
+--razmak: 20px;
+}
+ 
+body {
+    font-family: var(--main-font);
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    padding: 0;
+}
+ 
+.b1{
+    background-color: var(--main-color);
+}
+.b2{
+    background-color: var(--secondary-color);
+}
+.b3{
+    background-color: var(--highlight-color);
+}
+.b4{
+    background-color: var(--bg-color);
+}
+.b5{
+    background-color: var(--text-color);
+}
